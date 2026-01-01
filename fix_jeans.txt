@@ -1,0 +1,10 @@
+    'jeans': [
+        'https://picsum.photos/500/600?random=401',
+        'https://picsum.photos/500/600?random=402',
+        'https://picsum.photos/500/600?random=403',
+        'https://picsum.photos/500/600?random=404',
+        'https://picsum.photos/500/600?random=405',
+        'https://picsum.photos/500/600?random=406',
+        'https://picsum.photos/500/600?random=407',
+        'https://picsum.photos/500/600?random=408'
+    ]

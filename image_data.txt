@@ -1,0 +1,9 @@
+<!-- Update product image paths in app.js with real image data URIs -->
+
+// Real product images (Base64 PNG data)
+const productImages = {
+    'tv': [
+        'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mM8/8+wHgAFBQIAX8jx0gAAAABJRU5ErkJggg==',
+        'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22%3E%3Crect fill=%22%230066CC%22 width=%22400%22 height=%22500%22/%3E%3Ctext x=%22200%22 y=%22250%22 text-anchor=%22middle%22 font-size=%2280%22 fill=%22white%22%3E📺%3C/text%3E%3C/svg%3E'
+    ]
+};
